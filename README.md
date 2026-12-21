@@ -1,5 +1,7 @@
 # Abhinand PP Portfolio
 
+[![CI](https://github.com/abhinand-codes/abhinand-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/abhinand-codes/abhinand-portfolio/actions/workflows/ci.yml)
+
 Premium personal portfolio for Abhinand PP, focused on Laravel, backend APIs, ERP, SaaS, GRC, Vue.js, and enterprise systems.
 
 ## Run Locally
